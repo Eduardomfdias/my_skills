@@ -1,1 +1,33 @@
 # my_skills
+
+Marketplace de plugins do Claude com as minhas skills.
+
+As skills de terceiros não estão copiadas aqui: cada entrada em `.claude-plugin/marketplace.json` aponta para o repositório original, por isso as atualizações dos autores chegam sozinhas. Só as minhas skills vivem neste repositório, em `plugins/eduardo/`.
+
+| Plugin | Origem | Skills |
+| --- | --- | --- |
+| eduardo | este repositório | kpi-proposed, kpi-maturity-review, verificar-escrita-ia |
+| taste-skill | Leonxlnx/taste-skill | taste-skill |
+| taste-skill-classics | Leonxlnx/taste-skill-classics | minimalist-skill, brutalist-skill |
+| imagegen-skills | Leonxlnx/imagegen-skills | brandkit |
+| stop-slop | hardikpandya/stop-slop | stop-slop |
+| ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | ui-ux-pro-max |
+| frontend-design | anthropics/claude-plugins-official | frontend-design |
+
+## Instalar
+
+claude.ai: Plugins, Adicionar, Adicionar marketplace, `Eduardomfdias/my_skills`. Ligar "Sync automatically".
+
+Claude Code: `/plugin marketplace add Eduardomfdias/my_skills`
+
+## Acrescentar uma skill
+
+De terceiros: nova entrada no `marketplace.json` com `"source": { "source": "github", "repo": "dono/repo" }`. Se o repositório não tiver `.claude-plugin/plugin.json`, junta `"strict": false` e `"skills": ["./caminho/da/skill"]`.
+
+Minha: nova pasta em `plugins/eduardo/skills/<nome>/` com o `SKILL.md`.
+
+Validar antes do push: `claude plugin validate .`
+
+## Fora daqui
+
+claude-mem: o nome é reservado, por isso adiciona-se direto o marketplace do autor, `thedotmack/claude-mem`. Só funciona no Claude Code.

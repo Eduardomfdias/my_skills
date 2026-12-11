@@ -1,0 +1,80 @@
+{
+  "name": "eduardo-skills",
+  "description": "Skills do Eduardo: as próprias e as de terceiros, sempre a partir do repositório original.",
+  "owner": {
+    "name": "Eduardo Dias"
+  },
+  "plugins": [
+    {
+      "name": "eduardo",
+      "source": "./plugins/eduardo",
+      "description": "Skills próprias: kpi-proposed, kpi-maturity-review, verificar-escrita-ia."
+    },
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/taste-skill"
+      ],
+      "description": "Sites e landing pages com bom gosto; substitui design-taste-frontend e redesign-existing-projects."
+    },
+    {
+      "name": "taste-skill-classics",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill-classics"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/minimalist-skill",
+        "./skills/brutalist-skill"
+      ],
+      "description": "Estilos minimalista e brutalista (só quando chamados pelo nome)."
+    },
+    {
+      "name": "imagegen-skills",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/imagegen-skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/brandkit"
+      ],
+      "description": "Só o brandkit."
+    },
+    {
+      "name": "stop-slop",
+      "source": {
+        "source": "github",
+        "repo": "hardikpandya/stop-slop"
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Tira padrões de escrita de IA."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      "description": "Base de estilos, paletas e regras de UI/UX."
+    },
+    {
+      "name": "frontend-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "anthropics/claude-plugins-official",
+        "path": "plugins/frontend-design"
+      },
+      "description": "Design de interfaces da Anthropic."
+    }
+  ]
+}
