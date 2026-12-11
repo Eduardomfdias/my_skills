@@ -23,29 +23,43 @@
       "description": "Sites e landing pages com bom gosto; substitui design-taste-frontend e redesign-existing-projects."
     },
     {
-      "name": "taste-skill-classics",
+      "name": "minimalist-ui",
       "source": {
-        "source": "github",
-        "repo": "Leonxlnx/taste-skill-classics"
+        "source": "git-subdir",
+        "url": "Leonxlnx/taste-skill-classics",
+        "path": "skills/minimalist-skill"
       },
       "strict": false,
       "skills": [
-        "./skills/minimalist-skill",
-        "./skills/brutalist-skill"
+        "./"
       ],
-      "description": "Estilos minimalista e brutalista (só quando chamados pelo nome)."
+      "description": "Estilo minimalista editorial."
     },
     {
-      "name": "imagegen-skills",
+      "name": "industrial-brutalist-ui",
       "source": {
-        "source": "github",
-        "repo": "Leonxlnx/imagegen-skills"
+        "source": "git-subdir",
+        "url": "Leonxlnx/taste-skill-classics",
+        "path": "skills/brutalist-skill"
       },
       "strict": false,
       "skills": [
-        "./skills/brandkit"
+        "./"
       ],
-      "description": "Só o brandkit."
+      "description": "Estilo brutalista industrial."
+    },
+    {
+      "name": "brandkit",
+      "source": {
+        "source": "git-subdir",
+        "url": "Leonxlnx/imagegen-skills",
+        "path": "skills/brandkit"
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Pranchas de identidade de marca."
     },
     {
       "name": "stop-slop",

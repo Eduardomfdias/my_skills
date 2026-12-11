@@ -8,8 +8,9 @@ As skills de terceiros não estão copiadas aqui: cada entrada em `.claude-plugi
 | --- | --- | --- |
 | eduardo | este repositório | kpi-proposed, kpi-maturity-review, verificar-escrita-ia |
 | taste-skill | Leonxlnx/taste-skill | taste-skill |
-| taste-skill-classics | Leonxlnx/taste-skill-classics | minimalist-skill, brutalist-skill |
-| imagegen-skills | Leonxlnx/imagegen-skills | brandkit |
+| minimalist-ui | Leonxlnx/taste-skill-classics (skills/minimalist-skill) | minimalist-skill |
+| industrial-brutalist-ui | Leonxlnx/taste-skill-classics (skills/brutalist-skill) | brutalist-skill |
+| brandkit | Leonxlnx/imagegen-skills (skills/brandkit) | brandkit |
 | stop-slop | hardikpandya/stop-slop | stop-slop |
 | ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | ui-ux-pro-max |
 | frontend-design | anthropics/claude-plugins-official | frontend-design |
@@ -22,7 +23,7 @@ Claude Code: `/plugin marketplace add Eduardomfdias/my_skills`
 
 ## Acrescentar uma skill
 
-De terceiros: nova entrada no `marketplace.json` com `"source": { "source": "github", "repo": "dono/repo" }`. Se o repositório não tiver `.claude-plugin/plugin.json`, junta `"strict": false` e `"skills": ["./caminho/da/skill"]`.
+De terceiros: nova entrada no `marketplace.json` com `"source": { "source": "github", "repo": "dono/repo" }`. Para escolher só uma skill de um repositório com várias, usa `"source": { "source": "git-subdir", "url": "dono/repo", "path": "skills/nome" }` com `"strict": false` e `"skills": ["./"]` (o campo `skills` sozinho não filtra: a pasta `skills/` é sempre lida).
 
 Minha: nova pasta em `plugins/eduardo/skills/<nome>/` com o `SKILL.md`.
 
