@@ -89,6 +89,15 @@
         "path": "plugins/frontend-design"
       },
       "description": "Design de interfaces da Anthropic."
+    },
+    {
+      "name": "cmem-pro",
+      "source": {
+        "source": "git-subdir",
+        "url": "thedotmack/claude-mem",
+        "path": "cowork"
+      },
+      "description": "CMEM Pro: memória entre sessões e agentes na app Claude, via cmem.ai (serviço pago, envia atividade para cmem.ai)."
     }
   ]
 }

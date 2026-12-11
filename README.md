@@ -14,6 +14,7 @@ As skills de terceiros não estão copiadas aqui: cada entrada em `.claude-plugi
 | stop-slop | hardikpandya/stop-slop | stop-slop |
 | ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | ui-ux-pro-max |
 | frontend-design | anthropics/claude-plugins-official | frontend-design |
+| cmem-pro | thedotmack/claude-mem (cowork) | memória via cmem.ai |
 
 ## Instalar
 
@@ -31,4 +32,4 @@ Validar antes do push: `claude plugin validate .`
 
 ## Fora daqui
 
-claude-mem: o nome é reservado, por isso adiciona-se direto o marketplace do autor, `thedotmack/claude-mem`. Só funciona no Claude Code.
+claude-mem (versão local): o nome é reservado, por isso adiciona-se direto o marketplace do autor, `thedotmack/claude-mem`. Só funciona no Claude Code. A versão para a app Claude é o cmem-pro, acima.
